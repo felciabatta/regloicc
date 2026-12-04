@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from focaccia.timer import Timer
+from focaccia.timing import Timer
 from focaccia.utils import parse_none
 from serial import Serial
 
