@@ -16,6 +16,9 @@ References
 
 from pathlib import Path
 
+from focaccia.logging import CSVLogger
+from focaccia.timing import Timer, progress_timer
+from focaccia.utils import get_port, parse_none
 from pandas import DataFrame
 from pandas import concat as pdcat
 from serial import EIGHTBITS, PARITY_NONE, STOPBITS_ONE, Serial
@@ -196,7 +199,6 @@ from .constants import (
     VOLTYPE_MAX,
     VOLTYPE_MIN,
 )
-from .logging import CSVLogger
 from .messages import (
     BackstepsResponse,
     CalActualVolumeResponse,
@@ -404,8 +406,6 @@ from .reglotypes import (
     VolumeType1,
     VolumeType2,
 )
-from .timer import Timer
-from .utils import get_port, parse_none, progress_timer
 
 
 class RegloDevice:

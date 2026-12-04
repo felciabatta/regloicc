@@ -1,5 +1,6 @@
 """RegloICC Datatypes"""
 
+from focaccia.utils import parse_none
 from numpy import clip, format_float_scientific, uint
 
 from .constants import (
@@ -55,7 +56,6 @@ from .constants import (
     VOLTYPE_MAX,
     VOLTYPE_MIN,
 )
-from .utils import parse_none
 
 
 class RegloDataType:

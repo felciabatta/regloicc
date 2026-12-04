@@ -15,7 +15,8 @@ requires-python = ">= 3.13"
 dependencies = [
     "numpy",
     "pyserial",
-    "rich"
+    "rich",
+    "focaccia",
 ]
 license = "MIT"
 license-files = ["LICENSE"]

@@ -1,5 +1,7 @@
 from datetime import datetime
 
+from focaccia.timer import Timer
+from focaccia.utils import parse_none
 from serial import Serial
 
 from .constants import (
@@ -152,8 +154,6 @@ from .reglotypes import (
     VolumeType1,
     VolumeType2,
 )
-from .timer import Timer
-from .utils import parse_none
 
 
 class RegloMessage:
